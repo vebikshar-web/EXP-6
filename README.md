@@ -2,7 +2,7 @@
 
 | **Name:** |Vebiksha R | **Reg. No.:** |26017106 |
 |---|---|---|---|
-| **Date:** |04/12/2026 | **Batch / Section:** |CSE |
+| **Date:** |04/12/2026 | **Batch / Section:** |26ODJ153 |
 
 ---
 
